@@ -21,6 +21,6 @@ Dataset attributes:
 
 Samples attributes:
 * ID 
-* 
+* <As in array express>
 * Diagnosis (e.g. control/normal, preeclampsia, IUGR)
 
