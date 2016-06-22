@@ -1,7 +1,10 @@
 Article attributes:
-* 1
-* 2
-
+* Title
+* Authors
+* Keywords
+* MeSH terms
+* Year
+* Link
 
 Dataset attributes:
 * 1
